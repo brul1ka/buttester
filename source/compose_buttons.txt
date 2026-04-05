@@ -1,0 +1,14 @@
+--atlas
+-f rgba8888
+00_KEY_A.png
+01_KEY_B.png
+02_KEY_SELECT.png
+03_KEY_START.png
+04_KEY_DRIGHT.png
+05_KEY_DLEFT.png
+06_KEY_DUP.png
+07_KEY_DDOWN.png
+10_KEY_X.png
+11_KEY_Y.png
+CSTICK.png
+CPAD.png

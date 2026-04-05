@@ -1,0 +1,15 @@
+# binaries
+*.cia
+*.elf
+*.o
+*.bin
+*.smdh
+
+# temp
+*.wav_fixed.wav
+*.cwav
+build/
+
+# specific
+*.gpg
+.vscode
